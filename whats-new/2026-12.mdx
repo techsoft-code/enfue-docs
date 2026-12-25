@@ -4,6 +4,121 @@ sidebarTitle: "December"
 description: "What's new in Enfue in December 2026."
 ---
 
+<Update label="Dec 27, 2026" description="AI interview questions for each job, Enfue in six more languages, and clearer match scores">
+  ### Use different AI interview questions for each job
+
+  <Badge color="green">New</Badge> <Badge>AI Interviewer</Badge>
+
+  Each job can now have its own AI interview criteria and questions, next to your company's default set. Open **Settings → AI Assistant** and use **Role** to switch between **Default (no specific role)** and the jobs that have their own set. To add a set, click **Create** and pick the job under **What role are you hiring for?** If you don't pick one, the questions are saved as the default. You see a warning if saving would replace questions that already exist.
+
+  When you click **Create new AI interview** on an applicant's page, choose which role's questions the AI should use. The applicant's own job is selected for you and marked **Suggested**; if it has no questions, the default set is selected. The interview is scored on the criteria of the set you choose.
+
+  The job list in **Create AI interview questions** now shows public jobs first, then internal ones, each with a **Public** or **Internal** badge. Archived jobs are left out.
+
+  <Frame>
+    <img
+      src="/images/whats-new/2026-12-27/ai-interview-questions-1.png"
+      alt="Settings with the AI Assistant tab open on AI Interview Questions and the Role list expanded, showing Default (no specific role), Business Analyst and QA Engineer."
+    />
+  </Frame>
+
+  <Frame>
+    <img
+      src="/images/whats-new/2026-12-27/ai-interview-questions-2.png"
+      alt="The Create AI interview questions panel on its Role step with Business Analyst selected and a warning that saving will replace the existing questions."
+    />
+  </Frame>
+
+  <Frame>
+    <img
+      src="/images/whats-new/2026-12-27/ai-interview-questions-3.png"
+      alt="The Create new AI interview window on an example applicant's page with the role list open and Business Analyst marked Suggested."
+    />
+  </Frame>
+
+  ### Use Enfue in six more languages
+
+  <Badge color="green">New</Badge> <Badge>Languages</Badge>
+
+  Enfue is now available in Thai, Indonesian, Korean, Japanese, Dutch, and Simplified Chinese, as well as English and Vietnamese. Open the account menu in the top-right corner, point to **Language**, and pick yours. You can also change the language on the sign-in page, below the form.
+
+  <Frame>
+    <img
+      src="/images/whats-new/2026-12-27/languages-1.png"
+      alt="The company Home page in seven languages, each with the account menu open on Language and the list of eight languages."
+    />
+  </Frame>
+
+  <Frame>
+    <img
+      src="/images/whats-new/2026-12-27/languages-2.png"
+      alt="The personal workspace home page in seven languages, each with the account menu open on Language."
+    />
+  </Frame>
+
+  ### See when a match score is missing information, and why
+
+  <Badge color="blue">Improved</Badge> <Badge>Applicants</Badge>
+
+  Enfue now gives a match score only when there is enough information about the applicant. Otherwise you see **Not enough information**: point to it, or open **AI Review**, to see what's missing, such as a CV, work experience, or education. While a score is being worked out you see **Scoring…**, and if the AI can't finish you see **AI assessment unavailable** instead of an old score.
+
+  **AI Review** now starts with the **AI rating**. The factors below it are called **Profile signals**: they inform the rating, but don't add up to it. A factor that doesn't apply, for example because the job lists no required skills, shows **N/A** with the reason. Signals are green above 70%, yellow from 50% to 70%, and red below 50%.
+
+  <Frame>
+    <img
+      src="/images/whats-new/2026-12-27/match-score-1.png"
+      alt="An example applicant with the Not enough information label, a tooltip listing the missing CV or LinkedIn profile, work experience and education, and the same list under AI Review."
+    />
+  </Frame>
+
+  <Frame>
+    <img
+      src="/images/whats-new/2026-12-27/match-score-2.png"
+      alt="AI Review for an example applicant with an AI rating of 71 out of 100, and Profile signals where Skills Match, Relevant Experience and Role Fit show N/A with the reason."
+    />
+  </Frame>
+
+  ### Find emails and add people faster with the Chrome extension
+
+  <Badge color="blue">Improved</Badge> <Badge>Sourcing</Badge>
+
+  When **Email** is empty and you click **Pull from LinkedIn**, **Add as applicant**, or **Add as new contact**, the Enfue Recruiter extension now looks for the person's email. It fills in the first one it finds, work email before personal, and lists any others below the field. It never replaces what you typed. Found emails may be wrong, so check them before you save.
+
+  With the CRM turned on, one **Add** menu holds **Add as applicant** and **Add as new contact**. In the contact form, search your customers in **Customer**, or type a new name and choose **Create new customer**. The person's LinkedIn photo is saved with the contact. The button on LinkedIn profiles is now called **\+ Add as Applicant**.
+
+  See [Enfue Recruiter for Chrome](/integrations/chrome-extension).
+
+  ### Add a photo to a CRM contact
+
+  <Badge color="green">New</Badge> <Badge>CRM</Badge>
+
+  Open a contact in **Contacts** to upload a profile photo, or to remove the current one. The photo shows next to the contact's name in the list, and in the Chrome extension when you visit a LinkedIn profile that matches the contact.
+
+  ### Get cleaner job descriptions when you import jobs
+
+  <Badge color="blue">Improved</Badge> <Badge>Jobs</Badge>
+
+  Jobs imported from a careers page now keep their headings and lists, without the page's menus, share buttons, and footers. When AI helped arrange the text, the job's **Description** tab shows **AI-assisted formatting. AI can make mistakes — please review.** The note goes away once you change the wording and save.
+
+  <Frame>
+    <img
+      src="/images/whats-new/2026-12-27/job-import-1.png"
+      alt="An example job's Description tab with headings and bullet points, and the AI-assisted formatting note highlighted below the description."
+    />
+  </Frame>
+
+  ### Fixes and small improvements
+
+  - Editing a job now re-scores its applicants only when something that affects the match score changes.
+  - Searching for a job in **Link an existing job** on a CRM company now finds jobs by title, and shows **Can't find this job.** when there is no match.
+  - The Chrome extension now reads LinkedIn company pages it couldn't read before, and saves the full overview and website.
+  - Names pulled from LinkedIn no longer include emoji, pronouns, or credentials.
+  - Buttons in the Chrome extension no longer overlap in a narrow panel.
+  - When you import internships and every post found is a regular job, the import window now shows one clear notice.
+  - The summary cards on the **Interviews** page have an updated layout.
+  - The sign-in, sign-up, forgot password, and verify account pages on Enfue Jobs have a new design.
+</Update>
+
 <Update label="Dec 20, 2026" description="A CRM for the companies you hire for, Open to Work candidates in Talent Discovery, and feedback from inside the app">
   ### Keep track of the companies you hire for in the CRM
 
