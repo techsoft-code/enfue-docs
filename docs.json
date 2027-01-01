@@ -271,6 +271,13 @@
             "pages": [
               "whats-new/changelog",
               {
+                "group": "2027",
+                "pages": [
+                  "whats-new/2027-01"
+                ],
+                "icon": "calendar"
+              },
+              {
                 "group": "2026",
                 "icon": "calendar",
                 "pages": [
