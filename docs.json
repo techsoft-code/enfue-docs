@@ -274,7 +274,8 @@
                 "group": "2027",
                 "pages": [
                   "whats-new/2027-01"
-                ]
+                ],
+                "icon": "calendar"
               },
               {
                 "group": "2026",
