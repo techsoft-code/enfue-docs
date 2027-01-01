@@ -272,7 +272,9 @@
               "whats-new/changelog",
               {
                 "group": "2027",
-                "pages": []
+                "pages": [
+                  "whats-new/2027-01"
+                ]
               },
               {
                 "group": "2026",
